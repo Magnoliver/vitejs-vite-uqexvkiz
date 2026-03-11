@@ -1,3 +1,4 @@
+// @ts-ignore
 import MetaAdsDashboard from './meta-ads-dashboard'
 
 export default function App() {
